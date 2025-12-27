@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Music Player</title>
+    <style>
+        body { 
+            display: flex; justify-content: center; align-items: center; 
+            height: 100vh; margin: 0; background: #f0f2f5; font-family: sans-serif; 
+        }
+
+        /* The Player Card */
+        .player {
+            background: white; padding: 30px; border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            width: 300px; text-align: center;
+        }
+
+        /* Album Art Placeholder */
+        .album-art {
+            width: 200px; height: 200px; background: #ddd;
+            margin: 0 auto 20px; border-radius: 15px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 50px;
+        }
+
+        /* Progress Bar */
+        .progress-container {
+            background: #eee; height: 6px; border-radius: 10px; margin: 20px 0;
+            cursor: pointer; position: relative;
+        }
+        .progress-fill {
+            background: #ff4757; width: 45%; height: 100%; border-radius: 10px;
+            transition: width 0.3s;
+        }
+
+        /* Controls */
+        .controls { display: flex; justify-content: center; gap: 20px; align-items: center; }
+        
+        .play-btn {
+            background: #ff4757; color: white; border: none;
+            width: 50px; height: 50px; border-radius: 50%;
+            font-size: 20px; cursor: pointer; transition: transform 0.2s;
+        }
+
+        /* Interaction */
+        .play-btn:hover { transform: scale(1.1); background: #ff6b81; }
+        .progress-container:hover .progress-fill { background: #2ed573; }
+        
+        h3 { margin: 10px 0 5px; }
+        p { color: #888; margin: 0; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <div class="player">
+        <div class="album-art"><img src="Stay.jpeg" style="width:100%; border-radius:15px;"></div>
+        <h3>Stay</h3>
+        <p>Kid Laroi</p>
+
+        <div class="progress-container">
+            <div class="progress-fill"></div>
+        </div>
+
+        <div class="controls">
+            <span>⏮</span>
+            <button class="play-btn">▶</button>
+            <span>⏭</span>
+        </div>
+    </div>
+
+</body>
+</html>
